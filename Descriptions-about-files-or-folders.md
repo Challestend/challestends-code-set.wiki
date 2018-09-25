@@ -1,18 +1,16 @@
 # Folders
 
-## A number of incorrectly named programs
+## CF
+
+Programs submitted to [CodeForces](https://codeforces.com/).
+
+## Incorrectly named programs
 
 Programs written long ago which use different naming methods.
 
 I'm too lazy to rename them.
 
-The reason of its strange name is just that I don't want it to be placed among other folders.
-
 All of them were submitted to [luogu](https://www.luogu.org/).
-
-## CF
-
-Programs submitted to [CodeForces](https://codeforces.com/).
 
 ## LG
 
@@ -22,9 +20,17 @@ Programs submitted to [luogu](https://www.luogu.org/).
 
 Programs submitted to [LibreOJ](https://loj.ac/).
 
+## My problems
+
+Problems written by myself.
+
 ## NC
 
 Programs submitted to [NowCoder](https://www.nowcoder.com/514705863).
+
+## SLYZOJ
+
+Programs submitted to the online judge in my school.
 
 ## UVA
 
